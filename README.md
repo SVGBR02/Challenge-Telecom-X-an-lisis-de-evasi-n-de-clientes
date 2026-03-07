@@ -30,26 +30,13 @@ El repositorio está organizado de la siguiente manera:
 ```
 TelecomX-Churn-Analysis/
 │
-├── data/
-│   └── telecomx_dataset.json
-│
-├── notebook/
-│   └── TelecomX_LATAM.ipynb
-│
-├── images/
-│   └── churn_visualizations.png
-│
-├── README.md
-│
-└── requirements.txt
+├── TelecomX_LATAM.ipynb
+└── README.md
 ```
 
 ### Descripción de los archivos
 
-**data/**
-Contiene el dataset utilizado para el análisis. Los datos fueron obtenidos desde una API en formato JSON.
-
-**notebook/**
+**TelecomX_LATAM.ipynb**
 Incluye el notebook de Google Colab/Jupyter donde se desarrolla todo el proceso del proyecto:
 
 * carga de datos
@@ -57,13 +44,6 @@ Incluye el notebook de Google Colab/Jupyter donde se desarrolla todo el proceso 
 * análisis exploratorio
 * visualización de resultados
 * conclusiones
-
-**images/**
-Carpeta opcional para almacenar gráficos o visualizaciones que se quieran mostrar directamente en el repositorio.
-
-**requirements.txt**
-Lista de librerías necesarias para ejecutar el proyecto.
-
 ---
 
 # 📈 Ejemplos de Análisis y Visualizaciones
